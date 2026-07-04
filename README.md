@@ -1,6 +1,6 @@
 # Intelligent Robot Studio
 
-**Fulbright University Vietnam | ENG202 | Group 3**
+**ENG202 | Group 3**
 
 A line-following robot that avoids obstacles, detects and responds to traffic signs, and navigates to a fixed goal using polar-coordinate control. Built on Arduino Mega with an OpenMV camera and HC-SR04 ultrasonic sensor.
 
